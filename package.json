@@ -18,7 +18,7 @@
   "scripts": {
     "test": "node --test",
     "sync-web": "cp src/snapclean.js docs/snapclean.js",
-    "check-web": "node scripts/check-web-sync.js"
+    "check-web-sync": "node scripts/check-web-sync.js"
   },
   "engines": {
     "node": ">=18"
