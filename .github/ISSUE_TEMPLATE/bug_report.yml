@@ -1,0 +1,45 @@
+name: Bug report
+description: A file was cleaned incorrectly, failed to clean, or the tool crashed
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Never attach a real private photo.** Reproduce the issue with a synthetic or blank image, or strip it down to the smallest file that still shows the bug.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      options: [Web app (GitHub Pages), CLI, Library, CI / npm package]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Output of `snapclean --version` or the commit you used
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what did you get instead?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. snapclean report sample.jpg
+        2. ...
+    validations:
+      required: true
+  - type: checkboxes
+    id: sanity
+    attributes:
+      label: Checks
+      options:
+        - label: I reproduced this with a file that contains no private information
+          required: true
+        - label: I searched existing issues and this is not a duplicate
+          required: true

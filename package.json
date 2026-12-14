@@ -1,0 +1,47 @@
+{
+  "name": "snapclean",
+  "version": "1.0.0",
+  "description": "Remove EXIF, GPS and XMP metadata from photos without re-encoding. Offline in the browser or from the CLI.",
+  "type": "module",
+  "bin": {
+    "snapclean": "bin/snapclean.js"
+  },
+  "exports": {
+    ".": "./src/snapclean.js"
+  },
+  "files": [
+    "src",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "sync-web": "cp src/snapclean.js docs/snapclean.js",
+    "check-web": "node scripts/check-web-sync.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "exif",
+    "metadata",
+    "privacy",
+    "gps",
+    "jpeg",
+    "png",
+    "webp",
+    "image",
+    "strip-metadata",
+    "exif-remover"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mohamedkorsane/snapclean.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mohamedkorsane/snapclean/issues"
+  },
+  "homepage": "https://mohamedkorsane.github.io/snapclean/"
+}
